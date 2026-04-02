@@ -1,0 +1,9 @@
+{
+  "port": 3000,
+  "mode": "dev",
+  "trustedOrigins": ["http://localhost:3000"],
+  "rateLimit": {
+    "read": 10,
+    "write": 3
+  }
+}
